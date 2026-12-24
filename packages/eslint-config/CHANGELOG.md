@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.2](https://github.com/nicosantux/santux/compare/eslint-config-v1.0.1...eslint-config-v1.0.2) (2026-12-24)
+
+
+### 🐛 Bug Fixes
+
+* bump the minor-and-patch group with 10 updates ([#401](https://github.com/nicosantux/santux/issues/401)) ([c07a8f8](https://github.com/nicosantux/santux/commit/c07a8f8d0ab44bd3fef3c8bbfb6eadf27ca95c8f))
+* downgrade eslint-plugin-unicorn to 65.0.1 for eslint 9 ([#410](https://github.com/nicosantux/santux/issues/410)) ([fbdfdc8](https://github.com/nicosantux/santux/commit/fbdfdc8dc7ec732d4f56eba6e66e96e044a11e22))
+
 ## [1.0.1](https://github.com/nicosantux/santux/compare/eslint-config-v1.0.0...eslint-config-v1.0.1) (2026-11-15)
 
 
