@@ -55,6 +55,10 @@ jobs:
       - name: 📦 Install dependencies
         run: pnpm install --frozen-lockfile --strict-peer-dependencies
 
+      # A frozen install does not report unmet peers, even with --strict-peer-dependencies
+      - name: 🔗 Check peer dependencies
+        run: pnpm peers check
+
       - name: 🧹 Run oxlint
         run: pnpm lint
 
