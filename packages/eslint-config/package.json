@@ -98,7 +98,7 @@
     "globals": "17.15.1",
     "husky": "9.1.7",
     "prettier": "3.10.3",
-    "prettier-plugin-astro": "0.14.1",
+    "prettier-plugin-astro": "1.1.2",
     "prettier-plugin-tailwindcss": "0.8.1",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
@@ -127,7 +127,7 @@
     "globals": "17.15.1",
     "husky": "9.1.7",
     "prettier": "3.10.3",
-    "prettier-plugin-astro": "0.14.1",
+    "prettier-plugin-astro": "1.1.2",
     "prettier-plugin-tailwindcss": "0.8.1",
     "typescript-eslint": "8.77.0"
   },
