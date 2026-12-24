@@ -14,6 +14,16 @@ updates:
     # Matches minimumReleaseAge in pnpm-workspace.yaml, so pnpm accepts the proposed versions
     cooldown:
       default-days: 1
+    ignore:
+      # eslint-plugin-react and eslint-plugin-jsx-a11y do not support ESLint 10
+      - dependency-name: 'eslint'
+        update-types: ['version-update:semver-major']
+      # Needs ESLint 10 since version 66
+      - dependency-name: 'eslint-plugin-unicorn'
+        update-types: ['version-update:semver-major']
+      # typescript-eslint does not support TypeScript 7
+      - dependency-name: 'typescript'
+        update-types: ['version-update:semver-major']
     # One pull request for all minor and patch updates. Major updates stay separate.
     groups:
       minor-and-patch:
