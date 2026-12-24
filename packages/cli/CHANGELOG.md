@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.2](https://github.com/nicosantux/santux/compare/v3.0.1...v3.0.2) (2026-12-24)
+
+
+### 🐛 Bug Fixes
+
+* bump the minor-and-patch group with 10 updates ([#401](https://github.com/nicosantux/santux/issues/401)) ([c07a8f8](https://github.com/nicosantux/santux/commit/c07a8f8d0ab44bd3fef3c8bbfb6eadf27ca95c8f))
+
 ## [3.0.1](https://github.com/nicosantux/santux/compare/v3.0.0...v3.0.1) (2026-11-15)
 
 
