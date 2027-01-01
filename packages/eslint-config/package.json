@@ -85,11 +85,11 @@
     "@shadcn/lint": "0.2.5",
     "@stylistic/eslint-plugin": "5.10.0",
     "eslint": "9.39.5",
-    "eslint-config-prettier": "10.2.0",
+    "eslint-config-prettier": "10.3.0",
     "eslint-import-resolver-typescript": "4.4.6",
     "eslint-plugin-astro": "1.7.0",
     "eslint-plugin-check-file": "3.3.2",
-    "eslint-plugin-import-x": "4.20.4",
+    "eslint-plugin-import-x": "4.20.5",
     "eslint-plugin-jsx-a11y": "6.10.2",
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "7.1.1",
@@ -102,7 +102,7 @@
     "prettier-plugin-tailwindcss": "0.8.1",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.77.0",
+    "typescript-eslint": "8.79.0",
     "vitest": "5.1.2"
   },
   "peerDependencies": {
@@ -114,11 +114,11 @@
     "@stylistic/eslint-plugin": "5.10.0",
     "@typescript/typescript6": "6.0.2",
     "eslint": "9.39.5",
-    "eslint-config-prettier": "10.2.0",
+    "eslint-config-prettier": "10.3.0",
     "eslint-import-resolver-typescript": "4.4.6",
     "eslint-plugin-astro": "1.7.0",
     "eslint-plugin-check-file": "3.3.2",
-    "eslint-plugin-import-x": "4.20.4",
+    "eslint-plugin-import-x": "4.20.5",
     "eslint-plugin-jsx-a11y": "6.10.2",
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "7.1.1",
@@ -129,7 +129,7 @@
     "prettier": "3.10.3",
     "prettier-plugin-astro": "0.14.1",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "typescript-eslint": "8.77.0"
+    "typescript-eslint": "8.79.0"
   },
   "peerDependenciesMeta": {
     "@next/eslint-plugin-next": {
